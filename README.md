@@ -2,9 +2,9 @@
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)
-![Streamlit](https://img.shields.io/badge/Streamlit-1.28-red.svg)
-![scikit-learn](https://img.shields.io/badge/sklearn-1.2.2-orange.svg)
+![Python](https://img.shields.io/badge/Python-3.11+-blue.svg)
+![Streamlit](https://img.shields.io/badge/Streamlit-1.69-red.svg)
+![scikit-learn](https://img.shields.io/badge/sklearn-1.7.2-orange.svg)
 ![License](https://img.shields.io/badge/License-MIT-green.svg)
 
 **An advanced machine learning platform for early detection of chronic diseases**
@@ -117,8 +117,8 @@ The platform provides healthcare professionals and researchers with a fast, accu
 
 ### Machine Learning
 
-- **scikit-learn** 1.2.2 - Core ML algorithms
-- **XGBoost** 1.7.6 - Gradient boosting
+- **scikit-learn** 1.7.2 - Core ML algorithms
+- **XGBoost** 3.1.2 - Gradient boosting
 - **PyCaret** 3.2.0 - AutoML framework
 - **TensorFlow** 2.12.0 - Deep learning
 - **Keras** 2.15.0 - Neural networks
@@ -126,14 +126,14 @@ The platform provides healthcare professionals and researchers with a fast, accu
 
 ### Data Processing
 
-- **Pandas** 1.5.3 - Data manipulation
-- **NumPy** 1.23.5 - Numerical computing
-- **Joblib** 1.2.0 - Model serialization
+- **Pandas** 2.3.3 - Data manipulation
+- **NumPy** 2.3.5 - Numerical computing
+- **Joblib** 1.5.2 - Model serialization
 
 ### Visualization & Deployment
 
-- **Streamlit** 1.28.0 - Web interface
-- **Plotly** 5.17.0 - Interactive charts
+- **Streamlit** 1.69.0 - Web interface
+- **Plotly** 6.5.0 - Interactive charts
 
 ---
 
@@ -141,7 +141,7 @@ The platform provides healthcare professionals and researchers with a fast, accu
 
 ### Prerequisites
 
-- Python 3.8 or higher
+- Python 3.11 or higher
 - pip package manager
 - Virtual environment (recommended)
 
