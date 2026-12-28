@@ -415,8 +415,9 @@ if page == "🫘 Kidney Disease":
             pcc_enc = 1 if pcc == "present" else 0
             ba_enc = 1 if ba == "present" else 0
             htn_enc = 1 if htn == "yes" else 0
-            dm_enc = 1 if dm == "yes" else 0
-            cad_enc = 1 if cad == "yes" else 0
+            # Training codes: the raw data has stray variants, so dm no->3, yes->4 and cad no->1, yes->2
+            dm_enc = 4 if dm == "yes" else 3
+            cad_enc = 2 if cad == "yes" else 1
             appet_enc = 1 if appet == "poor" else 0
             pe_enc = 1 if pe == "yes" else 0
             ane_enc = 1 if ane == "yes" else 0
