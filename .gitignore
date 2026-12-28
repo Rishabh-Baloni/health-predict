@@ -41,8 +41,8 @@ ENV/
 .DS_Store
 Thumbs.db
 
-# Streamlit
-.streamlit/
+# Streamlit (config.toml holds the theme; keep secrets out)
+.streamlit/secrets.toml
 
 # Models (optional - you may want to track these)
 # models/*.pkl

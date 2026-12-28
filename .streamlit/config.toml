@@ -1,0 +1,42 @@
+[client]
+toolbarMode = "viewer"
+
+[server]
+enableStaticServing = true
+
+[theme]
+font = "Poppins, sans-serif"
+headingFontWeights = 600
+headingFontSizes = ["2.1rem", "1.35rem", "1.1rem"]
+baseRadius = "8px"
+baseFontSize = 15
+showWidgetBorder = true
+
+[[theme.fontFaces]]
+family = "Poppins"
+url = "app/static/poppins-latin-400-normal.woff2"
+weight = 400
+
+[[theme.fontFaces]]
+family = "Poppins"
+url = "app/static/poppins-latin-500-normal.woff2"
+weight = 500
+
+[[theme.fontFaces]]
+family = "Poppins"
+url = "app/static/poppins-latin-600-normal.woff2"
+weight = 600
+
+[theme.light]
+primaryColor = "#4F5DD6"
+backgroundColor = "#F2F4F9"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#1C2340"
+borderColor = "#D5DAE8"
+
+[theme.dark]
+primaryColor = "#5B68DC"
+backgroundColor = "#12141F"
+secondaryBackgroundColor = "#1B1E2C"
+textColor = "#E9EBF5"
+borderColor = "#363C52"

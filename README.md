@@ -9,7 +9,7 @@
 
 **An advanced machine learning platform for early detection of chronic diseases**
 
-[Live Demo](#) · [Report Bug](#) · [Request Feature](#)
+[Live Demo](https://healthpredict-ml.streamlit.app/) · [Report Bug](#) · [Request Feature](#)
 
 </div>
 
@@ -48,13 +48,13 @@ The platform provides healthcare professionals and researchers with a fast, accu
 
 ### 🎯 Core Capabilities
 
-- **Multi-Disease Detection**: Three specialized AI models for different chronic diseases
-- **High Accuracy**: Up to 100% accuracy on kidney disease detection
-- **User-Friendly Interface**: Intuitive Streamlit-based web interface
-- **Real-Time Predictions**: Instant results with confidence scores
-- **Visual Analytics**: Interactive charts and confidence gauges
-- **Sample Data Testing**: Quick test functionality with pre-loaded samples
-- **Clinical Recommendations**: Evidence-based suggestions for each prediction
+- **Three checks**: kidney disease, liver disease and Parkinson's disease
+- **Live result**: updates as values change, next to the form
+- **Range bars**: every value is shown against its usual range, with a plain explanation
+- **Three answers, not two**: "Signs", "No signs", or "Not clear" when the model is less than 70% sure
+- **Samples**: load an example patient in one click
+- **File upload**: score many voice recordings from a CSV
+- **Light and dark mode**, on desktop and phone
 
 ### 🔬 Advanced Features
 
@@ -200,23 +200,15 @@ The app will open in your browser at `http://localhost:8501`
 
 ### Quick Start
 
-1. **Select Disease Module**: Choose from the sidebar menu
-2. **Enter Clinical Data**: Fill in patient parameters
-3. **Get Prediction**: Click the predict button
-4. **View Results**: Analyze confidence scores and recommendations
+1. Pick **Kidney**, **Liver** or **Parkinson's** from the menu
+2. Load a sample, or type in every value (the model can't guess missing ones)
+3. Read the result and the list of values outside the usual range
 
-### Sample Data Testing
+### Reading the result
 
-- Check the "🎲 Use sample patient data" box
-- Pre-filled values will populate automatically
-- Click predict to see instant results
-
-### Interpreting Results
-
-- **Confidence Score**: Model certainty (0-100%)
-- **Positive Detection**: Red alert with clinical recommendations
-- **Negative Detection**: Green confirmation with health tips
-- **Gauge Visualization**: Interactive confidence meter
+- **Signs**: the model is at least 70% sure the values look like the disease
+- **Not clear**: the model is less than 70% sure either way
+- **No signs**: the model is at least 70% sure the values look healthy
 
 ---
 
@@ -246,7 +238,16 @@ The app will open in your browser at `http://localhost:8501`
 
 ```
 health-predict/
-├── app.py                         # Main Streamlit application
+├── app.py                         # Starts the app and builds the menu
+├── app_pages/                     # Home, Kidney, Liver, Parkinson's, About
+├── healthpredict/                 # Shared code
+│   ├── fields.py                  # Every input: label, explanation, usual range
+│   ├── predict.py                 # Loads the models and scores values
+│   ├── check_page.py              # Layout of the three check pages
+│   ├── batch.py                   # CSV upload
+│   └── ui.py                      # Styles, range bars, tags
+├── .streamlit/config.toml         # Colours and font, light and dark
+├── assets/, static/               # Logo and font files
 ├── requirements.txt               # Python dependencies
 ├── data/                          # Datasets
 │   ├── kidney_disease/
@@ -288,8 +289,6 @@ health-predict/
 │   ├── train_parkinsons_xgboost.py
 │   └── train_parkinsons_pycaret_automl.py
 │
-├── notebooks/                     # Optional notebooks
-├── pages/                         # Optional Streamlit pages
 ├── .gitignore                     # Git ignore file
 └── README.md                      # This file
 ```
